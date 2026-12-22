@@ -1,0 +1,8 @@
+N=9 largest 4-AP-free subset 6, interval of the same size 7 OK nodes 58 0.0s
+N=10 largest 4-AP-free subset 7, interval of the same size 8 OK nodes 44 0.0s
+N=28 largest 4-AP-free subset 16, interval of the same size 17 OK nodes 12004 0.0s
+N=30 largest 4-AP-free subset 17, interval of the same size 18 OK nodes 6064 0.0s
+N=34 largest 4-AP-free subset 19, interval of the same size 20 OK nodes 9660 0.0s
+N=54 largest 4-AP-free subset 27, interval of the same size 28 OK nodes 12925940 8.3s
+N=60 largest 4-AP-free subset 29, interval of the same size 30 OK nodes 110255905 70.5s
+N=70 largest 4-AP-free subset 33, interval of the same size 34 OK nodes 679852068 466.0s
