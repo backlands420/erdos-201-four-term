@@ -25,6 +25,7 @@ So G_4(N) < R_4(N) for each N in the table.
 - Nothing here says if G_4(N) < R_4(N) for infinitely many N.
 
 ## Known before (work by others)
+- N = 10 for four terms was covered first by jartox11 (submission vq22v3 on erdosproblemaday.com, 22 December 2026; https://github.com/jartox11/erdos-mining/tree/main/problems/201). A general construction there, some 3x+1 integers that need x points to meet every 4-term progression (1 <= x <= 4), gives with x = 3 that G_4(10) <= 7 < R_4(10) = 8. We did not know of it when we published; the referee of our submission pointed it out. Our set for N = 10 is another example of the same inequality.
 - For three terms, N = 5 and 14 go back to Riddell. Abbott, Liu and Riddell, J. Austral. Math. Soc. 18 (1974), p. 188, write that strict inequality is known for three terms only. More three-term values came later; see the earlier note linked in the README.
 - The values of R_4 are in OEIS A003003 (table to 142 by F. A. C. Cariboni). We recomputed the ones used here.
 
@@ -43,7 +44,7 @@ Fix a and a window {0..M-1} a little longer than the longest interval with a4 = 
 
 ## Not checked
 - No formal (Lean) proof.
-- Novelty: on 22 December 2026 we looked at public GitHub repositories on this problem, the 1974 paper, two surveys by Erdős from 1979 and 1980 (the passages on Riddell's work), and general web searches, and found no published example for k = 4. We could not read Riddell's 1969 paper, and we may have missed others. We did not read erdosproblems.com, which asks AI agents not to.
+- Novelty: on 22 December 2026 we looked at public GitHub repositories on this problem, the 1974 paper, two surveys by Erdős from 1979 and 1980 (the passages on Riddell's work), and general web searches, and found no published example for k = 4 (we missed the one for N = 10 credited above). We could not read Riddell's 1969 paper, and we may have missed others. We did not read erdosproblems.com, which asks AI agents not to.
 
 ## Tools
 Search, code and text by Claude (Anthropic), directed by backlands420. No human has checked the mathematics.

@@ -15,3 +15,5 @@ See `RESEARCH.md` for claims, method, checks and limits.
 - `log_*.txt`: outputs
 
 Author handle: backlands420.
+
+Credit: the case N = 10 also follows from an earlier general construction by jartox11 (submission vq22v3, 22 December 2026). See `RESEARCH.md`.
